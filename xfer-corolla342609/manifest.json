@@ -1,0 +1,55 @@
+{
+ "stock": "342609",
+ "files": [
+  {
+   "name": "342609-01-front-34-driver.jpg",
+   "bytes": 345322,
+   "sha256": "28e136d9bd3a4cc94b059346a87d146a72c71f6c59122a1e1302f83328e33227"
+  },
+  {
+   "name": "342609-02-rear-34-driver.jpg",
+   "bytes": 324439,
+   "sha256": "eac31e129b14ab034764856e5fea3fc92b5d99d1730c4093688b6cae2dbdb59d"
+  },
+  {
+   "name": "342609-03-rear-34-passenger.jpg",
+   "bytes": 303790,
+   "sha256": "a14e31e3edbc20db0f41b960c0abda89f212a6ea46ae98329a7a86d426fc617e"
+  },
+  {
+   "name": "342609-04-front-34-passenger.jpg",
+   "bytes": 319874,
+   "sha256": "ced14bd4b38e552ade70efc1fb9de636bd64de6e780d7b39b51dc4c52d19abb5"
+  },
+  {
+   "name": "342609-05-wheel.jpg",
+   "bytes": 730943,
+   "sha256": "b9a7813880898f69493b3a2c156e9298406cb4ad3bb157d5ea8a6a1d2675530b"
+  },
+  {
+   "name": "342609-06-front-interior.jpg",
+   "bytes": 450246,
+   "sha256": "90bfa760a97895fcfff7802942121c42ed03241b43968087548322454507ec13"
+  },
+  {
+   "name": "342609-07-dash.jpg",
+   "bytes": 319045,
+   "sha256": "86f5a5366b92addf8bfe4e4069512082046c87ee2fc40a0ec0fadf6393fc8e57"
+  },
+  {
+   "name": "342609-08-rear-seats.jpg",
+   "bytes": 248677,
+   "sha256": "1983aca2fd4f64c382f9b263a4720bf21a26fd55a4a7194d192e2c018871a253"
+  },
+  {
+   "name": "342609-09-trunk.jpg",
+   "bytes": 452018,
+   "sha256": "aed5553a390e62372a4cfe49233371543aa754844dcfa2b6b2dfc5c46a6c4b8b"
+  },
+  {
+   "name": "342609-10-engine.jpg",
+   "bytes": 786225,
+   "sha256": "b935c5161521b7f43f2bf160cf0793a58a5a2d0c9d9dc4c1c337efb030e0810e"
+  }
+ ]
+}
